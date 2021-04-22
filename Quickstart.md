@@ -7,7 +7,7 @@ An Overview of getting started using PPMLib. In this guide we'll focus on readin
 var file = new PPMFile(); //initialize the PPMFile
 file.LoadFrom("PATH_TO_FILE.ppm");
 ```
-With simple two-liner we now have the entire Flipnote loaded. Now we can read out all the metadata associated with it. For instance:
+With this simple two-liner we now have the entire Flipnote loaded. Now we can read out all the metadata associated with it. For instance:
 ```CS
 int framecount = file.FrameCount;
 double framerate = file.FrameRate;
